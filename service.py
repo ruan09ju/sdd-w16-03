@@ -32,7 +32,7 @@ def post_book(description, ai=ai_service.ask_groq, db_file=config.DB_FILE):
         condition = config.DEFAULT_CONDITION
     price = int(price_text)
     new_id = database.add_listing(description, title, category, condition, price, db_file)
-    return f"已刊登 {new_id} 號：{title}（{category}，{condition}，{price} 元）。"
+    return f"已刊登 {new_id} 號：{title}（{category}，{condition}，{price} 元）。請於 7 天內與買家面交。"
 
 
 def search_books(category, db_file=config.DB_FILE):
