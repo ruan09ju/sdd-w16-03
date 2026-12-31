@@ -16,6 +16,7 @@ def on_search(category):
 def build_ui():
     with gr.Blocks(title="AI 二手教科書交換平台") as demo:
         gr.Markdown("# AI 二手教科書交換平台")
+        gr.Markdown("使用說明：輸入一句話刊登二手書，可依類別查詢，售出後輸入編號標記。")
 
         gr.Markdown("## 刊登二手書")
         description = gr.Textbox(label="一句話描述", placeholder="微積分課本八成新，賣 300 元")
